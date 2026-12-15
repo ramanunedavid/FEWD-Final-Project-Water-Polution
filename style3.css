@@ -8,3 +8,11 @@ body {
 section {
   width: 50vw;
 }
+
+img {
+  max-width: 100%;
+}
+
+ol {
+  text-align: left;
+}
