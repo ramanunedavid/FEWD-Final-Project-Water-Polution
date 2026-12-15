@@ -1,0 +1,29 @@
+p {
+    color:red;
+    font-size: 30px;
+    background-color:blue;
+
+}
+
+.one{
+    font-size:50px;
+    background-color:yellow;
+    text-align:center;
+}
+
+#two{
+    color:purple;
+}
+
+div{
+    border:solid black 3px;
+    margin:50px 75px;
+}
+
+.three{
+    margin:10px 1.25px;
+}
+
+.four{
+    padding:10px 20px;
+}
