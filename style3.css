@@ -9,10 +9,40 @@ section {
   width: 50vw;
 }
 
+h2 {
+  padding: 30px;
+  font-size: 1.6rem;
+}
+
+p {
+  font-size: 1.3rem;
+}
+
 img {
   max-width: 100%;
 }
 
-ol {
+ol,
+ul {
   text-align: left;
+  font-size: 1.2rem;
+}
+
+.fields-of-study {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+ul li {
+  flex: 0 0 50%;
+}
+
+.fields-images {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+}
+
+.fields-images img {
+  max-width: 40%;
 }
