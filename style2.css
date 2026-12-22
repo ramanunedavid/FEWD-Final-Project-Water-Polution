@@ -1,29 +1,19 @@
-p {
-    color:red;
-    font-size: 30px;
-    background-color:papayawhip;
-
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
 }
 
-.one{
-    font-size:50px;
-    background-color:powderblue;
-    text-align:center;
+section {
+  width: 50vw;
 }
 
-#two{
-    color:purple;
+ol {
+  text-align: center;
 }
 
-div{
-    border:solid black 3px;
-    margin:50px 75px;
+img {
+  max-width: 85%;
 }
 
-.three{
-    margin:10px 1.25px;
-}
-
-.four{
-    padding:10px 20px;
-}
